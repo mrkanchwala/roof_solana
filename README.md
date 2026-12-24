@@ -12,7 +12,7 @@ our scanner checks the theft transactions. Once it confirms the loss, the pool p
 
 Status: this `main` branch holds the earlier SOL demo pool, which is no longer online. The current pool uses USDC, is
 under audit, and lives on the [`solana-usdc-pool`](https://github.com/mrkanchwala/roof_solana/tree/solana-usdc-pool)
-branch. You can try it on Solana devnet at https://safustaking.com/?chain=solana.
+branch. You can try it on Solana devnet at https://roof.money/?chain=solana.
 
 ## How it works
 
