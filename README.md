@@ -1,22 +1,25 @@
-# SAFU Staking on Solana
+# ROOF on Solana
+
+ROOF was formerly SAFU. Folder and package names in the code still say `safu`.
 
 **A stake that turns stolen crypto into payouts.** Stake once. Crypto stolen? Code pays up to 15x.
 
-Automatic payouts when crypto is stolen from a covered wallet. SAFU is a shared protection pool on Solana: you stake
-SOL and pick up to two wallets to cover, on Solana or Ethereum. If one is drained through a malicious
+Automatic payouts when crypto is stolen from a covered wallet. ROOF is a shared protection pool on Solana: you stake
+SOL and pick up to two wallets to cover, on Solana or Ethereum. If crypto is stolen from one through a malicious
 link or token approval, a stolen key, a sandwich attack or a wrongful liquidation, you file a claim and
-our scanner checks the drain transactions. Once it confirms the loss, the pool pays you back, up to 15,
+our scanner checks the theft transactions. Once it confirms the loss, the pool pays you back, up to 15,
 10 or 5 times your stake depending on the covered wallet's history, and nobody votes on it.
 
-Status: live on Solana devnet at https://solana.safustaking.com, with Ethereum cover read on Sepolia.
-This is a test-network build with no real users.
+Status: this `main` branch holds the earlier SOL demo pool, which is no longer online. The current pool uses USDC, is
+under audit, and lives on the [`solana-usdc-pool`](https://github.com/mrkanchwala/roof_solana/tree/solana-usdc-pool)
+branch. You can try it on Solana devnet at https://safustaking.com/?chain=solana.
 
 ## How it works
 
 - **Stakers** stake SOL and register up to two covered wallets, proving they own each one.
 - **Backers** add SOL without cover to make the pool bigger, and share the staking yield with stakers.
 - The pool stakes its SOL through Marinade (mSOL) while it waits for claims.
-- A claim names up to five drain transactions within 30 days of the drain. The scanner checks each one on
+- A claim names up to five theft transactions within 30 days of the theft. The scanner checks each one on
   its own chain, the oracle signs the verdict with a key held in a cloud key vault, and the program
   checks that Ed25519 signature and the tier ceiling before it pays.
 - A claim can be approved once the stake is 90 days old. The payout then streams over 45 days after a
@@ -37,7 +40,7 @@ and Alchemy.
 - Let stakers borrow against what they staked while their cover stays on.
 - Earn more on the money waiting in the pool.
 - Accept USDC from any chain through Circle's CCTP.
-- Partner pools: wallets, apps and protocols run their own SAFU pool so their users are covered.
+- Partner pools: wallets, apps and protocols run their own ROOF pool so their users are covered.
 
 ## Repo layout
 
