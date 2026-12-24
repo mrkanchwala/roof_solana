@@ -1,13 +1,17 @@
-# SAFU Staking on Solana
+# ROOF on Solana
 
-One USDC pool on Solana that pays you back when a wallet you registered is drained. Covered wallets
+ROOF was formerly SAFU. Folder and package names in the code still say `safu`.
+
+**Stake once. Crypto stolen? Code pays up to 15x.**
+
+One USDC pool on Solana that pays you when crypto is stolen from a wallet you registered. Covered wallets
 can sit on Solana, Ethereum or Stellar. Payouts follow rules set in advance, and nobody votes on a
 claim.
 
-This branch, `solana-usdc-pool`, is the USDC pool going to audit: the same rules, roles and settings
-as the Stellar pool in [safu_multichain](https://github.com/mrkanchwala/safu_multichain), rebuilt in
-Anchor. `main` still holds the earlier SOL demo pool (Marinade staking). The USDC pool is not
-deployed yet; a devnet run comes before the audit.
+This branch, `solana-usdc-pool`, is the USDC pool under audit with Hashlock: the same rules, roles and settings
+as the Stellar pool in [roof_multichain](https://github.com/mrkanchwala/roof_multichain), rebuilt in
+Anchor. `main` still holds the earlier SOL demo pool (Marinade staking). The USDC pool runs
+on Solana devnet at https://safustaking.com/?chain=solana, and moves to roof.money in January 2027.
 
 ## How it works
 
@@ -17,7 +21,7 @@ deployed yet; a devnet run comes before the audit.
    it earns yield and is never forfeited on a claim.
 2. **Register up to three covered wallets** on any mix of Solana, Ethereum and Stellar. You prove
    each one is yours; a covered wallet is bound to your stake for good.
-3. **File a claim** within 30 days of a drain, citing up to 20 drain transactions. The scanner checks
+3. **File a claim** within 30 days of a theft, citing up to 20 theft transactions. The scanner checks
    each one on its own chain, the oracle signs the result with a key held in AWS KMS, and the program
    checks that signature against its own limits before any money moves.
 4. **Collect the payout.** A claim filed before your stake is 90 days old is recorded at full value
@@ -79,7 +83,7 @@ audit scope: [docs/AUDIT_SCOPE.md](docs/AUDIT_SCOPE.md). How each piece maps to 
 
 ## Status
 
-Not audited yet, and not deployed. Known, deliberate design choices are written up for the auditor
+Under audit with Hashlock (tag `audit-freeze-2026-11-18`), and live on Solana devnet only. Known, deliberate design choices are written up for the auditor
 in [docs/AUDITOR_DISCLOSURES.md](docs/AUDITOR_DISCLOSURES.md), and the threat model is in
 [docs/STRIDE_THREAT_MODEL.pdf](docs/STRIDE_THREAT_MODEL.pdf). Prior work this code builds on:
 [DISCLOSURE.md](DISCLOSURE.md).
