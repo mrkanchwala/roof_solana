@@ -12,7 +12,7 @@
  */
 
 const TRY_LATER = "Nothing was lost. Try again in a few minutes.";
-const OUR_SIDE = "Something went wrong on our side. Nothing was lost. Try again, and tell the SAFU team if it keeps happening.";
+const OUR_SIDE = "Something went wrong on our side. Nothing was lost. Try again, and tell the ROOF team if it keeps happening.";
 const NETWORK_BUSY = `The network isn't responding right now. ${TRY_LATER}`;
 const DAILY_LIMIT = "The pool has reached its payout limit for today. Try again tomorrow.";
 const NO_LIQUIDITY = "The pool can't pay this out right now. Nothing was lost. Try again later.";
@@ -42,7 +42,7 @@ const PROGRAM_ERRORS: Record<string, string> = {
   StakeBelowMinimum: "What stays in your stake would be below the minimum. Take it all out instead, or take out less.",
   AmountExceedsStake: "That's more than your stake.",
   BeneficiaryIsPoolAccount: OUR_SIDE,
-  StakeSuspended: "Payouts on this stake are on hold. Contact the SAFU team.",
+  StakeSuspended: "Payouts on this stake are on hold. Contact the ROOF team.",
   NoSuchQueuedClaim: "This claim isn't waiting in line anymore. Refresh the page.",
   QueueReleaseNotYetEligible: "The pool doesn't have room for this claim yet. It stays in line; try again later.",
   ClaimNotPending: "This claim has already moved past its waiting period.",
@@ -97,8 +97,8 @@ const PATTERNS: [RegExp, string][] = [
   [/user rejected|reject.*request|declined|denied/i, "Request was declined in the wallet."],
   [/insufficient lamports|no record of a prior credit|insufficient funds/i, "Not enough SOL in this wallet."],
   [/blockhash not found|block height exceeded/i, "This took too long to sign. Try again."],
-  [/failed to fetch|networkerror|load failed/i, "We couldn't reach SAFU. Check your connection and try again."],
-  // The API answered, so the connection is fine: a 5xx is a fault on SAFU's side.
+  [/failed to fetch|networkerror|load failed/i, "We couldn't reach ROOF. Check your connection and try again."],
+  // The API answered, so the connection is fine: a 5xx is a fault on ROOF's side.
   [/request failed \(5\d\d\)/i, OUR_SIDE],
 ];
 
@@ -172,7 +172,7 @@ export function toFriendlyError(error: unknown): FriendlyError {
     if (pattern.test(raw)) return { message, raw };
   }
   return {
-    message: "This didn't go through. Try again in a moment, and tell the SAFU team if it keeps happening.",
+    message: "This didn't go through. Try again in a moment, and tell the ROOF team if it keeps happening.",
     raw,
   };
 }

@@ -17,7 +17,7 @@ export function TxStatus({ action }: { action: Action }) {
     const friendly = toFriendlyError(action.error);
     if (friendly.cancelled) return null;
     // The raw error goes to the console only, for support. The page shows the sentence.
-    console.warn("[safu]", friendly.raw);
+    console.warn("[roof]", friendly.raw);
     return (
       <div className="tx-status error">
         <div>{friendly.message}</div>

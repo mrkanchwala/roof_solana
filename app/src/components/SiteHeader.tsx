@@ -7,7 +7,7 @@ import type { AppClient } from "../lib/client";
 
 // The FAQ, whitepaper and protocols pages describe the USDC pool on Stellar and aren't on this site yet.
 const NAV: { label: string; href: string; view?: View; external?: boolean }[] = [
-  { label: "safustaking.com", href: LINKS.site, external: true },
+  { label: "roof.money", href: LINKS.site, external: true },
   { label: "Feedback", href: LINKS.feedback, external: true },
 ];
 
@@ -42,9 +42,9 @@ export function SiteHeader({ client, view }: { client: AppClient; view: View }) 
   return (
     <header>
       <div className="wrap">
-        <a className="logo" href="#" aria-label="SAFU Staking home">
-          <img src="/logo.png" alt="SAFU" />
-          <span className="name">SAFU Staking</span>
+        <a className="logo" href="#" aria-label="ROOF home">
+          <img src="/logo.png" alt="ROOF" />
+          <span className="name">ROOF</span>
           <span className="fam">Solana</span>
         </a>
         <div className="header-right">
@@ -56,10 +56,10 @@ export function SiteHeader({ client, view }: { client: AppClient; view: View }) 
             {menuOpen ? <div className="wallet-dropdown nav-dropdown">{links}</div> : null}
           </div>
           <div className="social">
-            <a href={LINKS.x} aria-label="SAFU on X" title="X" {...EXT}>
+            <a href={LINKS.x} aria-label="ROOF on X" title="X" {...EXT}>
               <XIcon />
             </a>
-            <a href={LINKS.telegram} aria-label="SAFU on Telegram" title="Telegram" {...EXT}>
+            <a href={LINKS.telegram} aria-label="ROOF on Telegram" title="Telegram" {...EXT}>
               <TelegramIcon />
             </a>
           </div>

@@ -1,4 +1,4 @@
-// X and Telegram marks, the same paths as the main safustaking.com footer.
+// X and Telegram marks, the same paths as the main roof.money footer.
 export function XIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
