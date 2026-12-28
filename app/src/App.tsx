@@ -37,7 +37,7 @@ export default function App() {
       <section className="hero">
         <div className="wrap">
           <h1>
-            SAFU pays your wallet back.
+            ROOF pays your wallet back.
             <br />
             <em>Automatically. No vote. No appeal.</em>
           </h1>

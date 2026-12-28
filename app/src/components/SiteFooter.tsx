@@ -10,22 +10,22 @@ export function SiteFooter() {
         <div className="footer-brand">
           <p>
             <img src="/logo.png" alt="" style={{ height: 16, verticalAlign: -3, marginRight: 6 }} />
-            Built by SAFU, the same deterministic, no-vote protocol already live on Ethereum.
+            Built by ROOF, the same deterministic, no-vote protocol already live on Ethereum.
           </p>
           <div className="social">
-            <a href={LINKS.x} aria-label="SAFU on X" title="X" {...EXT}>
+            <a href={LINKS.x} aria-label="ROOF on X" title="X" {...EXT}>
               <XIcon />
             </a>
-            <a href={LINKS.telegram} aria-label="SAFU on Telegram" title="Telegram" {...EXT}>
+            <a href={LINKS.telegram} aria-label="ROOF on Telegram" title="Telegram" {...EXT}>
               <TelegramIcon />
             </a>
           </div>
         </div>
         <div className="footer-cols">
           <div>
-            <h4>SAFU</h4>
+            <h4>ROOF</h4>
             <a href={LINKS.site} {...EXT}>
-              safustaking.com
+              roof.money
             </a>
             <a href={LINKS.github} {...EXT}>
               GitHub

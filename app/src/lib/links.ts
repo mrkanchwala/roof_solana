@@ -1,9 +1,9 @@
 // External links shared by the header, footer and the explainer pages, the same
-// targets as the main safustaking.com site.
+// targets as the main roof.money site.
 export const LINKS = {
-  site: "https://safustaking.com",
+  site: "https://roof.money",
   feedback: "https://docs.google.com/forms/d/1qD9IrIkfs39Wupaw5y-zvCS46Ppq4JQiIsRgV9D3s80/viewform",
-  x: "https://x.com/safu_staking",
+  x: "https://x.com/roofdotmoney",
   telegram: "https://t.me/+sza3oozmzzJlNzk0",
   github: "https://github.com/mrkanchwala",
   bdIntake: "https://docs.google.com/forms/d/e/1FAIpQLSefYrJjgxzJrHJe59U7BFottI7KrQMwgiq_txmShbxBBmWk9w/viewform",
