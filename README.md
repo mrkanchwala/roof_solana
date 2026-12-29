@@ -2,7 +2,7 @@
 
 ROOF was formerly SAFU. Folder and package names in the code still say `safu`.
 
-**A stake that turns stolen crypto into payouts.** Stake once. Crypto stolen? Code pays up to 15x.
+**A stake that turns stolen crypto into payouts.** Stake once. Crypto stolen? ROOF pays up to 15x automatically.
 
 Automatic payouts when crypto is stolen from a covered wallet. ROOF is a shared protection pool on Solana: you stake
 SOL and pick up to two wallets to cover, on Solana or Ethereum. If crypto is stolen from one through a malicious
